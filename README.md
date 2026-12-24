@@ -33,11 +33,8 @@ it had, with the same storage and link formats, plus the changes listed under
 "Improvements over textarea-master" in [CHANGELOG.md](CHANGELOG.md).
 [docs/PARITY.md](docs/PARITY.md) names the test that guards each feature.
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/textarea](https://gitguy268.github.io/textarea/) · [gitguy268-textarea.vercel.app](https://gitguy268-textarea.vercel.app/)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 22** or newer.
@@ -66,7 +63,6 @@ it had, with the same storage and link formats, plus the changes listed under
 5. **Open <http://127.0.0.1:8080/>** in your browser. `start.command` uses <http://localhost:2501/>. Press `Ctrl+C` to stop.
 
 > The Whisper and MiniCPM model files (about 4.7 GB) are not in this repository, so speech to text and those AI models stay unavailable until you add them under `models/`. The editor works without them.
-<!-- run-steps:end -->
 
 ## Features
 
